@@ -126,22 +126,7 @@ class SavingsAccount(BankAccount):
 
 
 
-#Testing
 
-acc1 = CurrentAccount("Romel Lartey", "12221111", 1000)
-acc2 = CurrentAccount("Kim Lartey", "12221112", 500)
-acc3 = ''
-print(acc1.balance)
-print(acc2.balance)
-
-acc1.transfer(acc3, 500)
-
-print(acc1.balance)
-print(acc2.balance)
-
-pprint(acc1.history)
-print(acc2.datecreated)
-    
 
             
 
