@@ -1,1 +1,4 @@
 test_bank_account.py
+bank_account.log
+errors.log
+testing.py
